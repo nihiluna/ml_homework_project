@@ -59,7 +59,7 @@
 
 ## 4. Оценка веб-приложения на Streamlit
 
-**Демо-приложение в облаке:** [[[https://mlhomeworkproject-sdm6xomrjfydci5zh3sqs9.streamlit.app](https://mlhomeworkproject-k8lxhxdbg49h9cvizw8s9t.streamlit.app)]](https://mlhomeworkproject-k8lxhxdbg49h9cvizw8s9t.streamlit.app)
+**Демо-приложение в облаке:** [(https://mlhomeworkproject-k8lxhxdbg49h9cvizw8s9t.streamlit.app)](https://mlhomeworkproject-d88gripakgguja7ek7f8vy.streamlit.app)](https://mlhomeworkproject-d88gripakgguja7ek7f8vy.streamlit.app/)
 
 ### Удобство использования (UX)
 * **Логичная структура:** интерфейс разделён на три вкладки (`EDA и графики`, `Прогноз стоимости`, `Веса модели`), что избавляет пользователя от перегруженности экрана и позволяет последовательно изучить данные, сделать прогноз и интерпретировать результат.
