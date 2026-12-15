@@ -1,6 +1,7 @@
 streamlit
 pandas
 numpy<2.0
+pyarrow<18.0
 scikit-learn==1.6.1
 matplotlib
 seaborn
