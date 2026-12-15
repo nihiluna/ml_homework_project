@@ -9,7 +9,6 @@ import seaborn as sns
 # Настройка страницы
 st.set_page_config(
     page_title="Прогноз стоимости автомобилей",
-    # page_icon="🚗",
     layout="wide"
 )
 
@@ -19,10 +18,11 @@ st.markdown(
     "прогнозирования цены авто с помощью обученной Ridge-регрессии и анализа весов модели."
 )
 
+APP_DIR = Path(__file__).resolve().parent
+MODEL_PATH = APP_DIR / "model.pickle"
 
-# 1. Загрузка артефактов из .pickle с кэшированием
 @st.cache_resource
-def load_artifacts(path="model.pickle"):
+def load_artifacts(path=MODEL_PATH):
     with open(path, "rb") as f:
         return pickle.load(f)
 
